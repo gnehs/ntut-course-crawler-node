@@ -1,0 +1,18 @@
+[
+  {
+    "teacher": "陳偉堯",
+    "email": "waltchen@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=10918",
+    "latestUpdate": "2026-11-30 21:45:40",
+    "outline": "這是土木系大學部學生的第二門程式語言課程，將銜接基礎的Fortran程式設計，並準備學生進入FIT-2。本課程將以C/C++教導變數宣告、運算式撰寫、控制敘述、判斷敘述、分支敘述、重複迴圈、指標使用、檔案讀寫、函數宣告和陣列應用等課題。",
+    "schedule": "Week 01 (2/23)：課程說明；第1章預備知識；第2章用C++解決問題；如何善用AI；以AI協助安裝Code::Blocks｜SFML Unit 1：建立可攜式SFML專案\nWeek 02 (3/2)：第3章指定、格式化與互動式輸入｜SFML Unit 2：時間與速度\nWeek 03 (3/9)：第4章選擇結構｜SFML Unit 3：邊界反彈、鍵盤事件\nWeek 04 (3/16)：第5章重複敘述｜SFML Unit 4：重力與遊戲迴圈；公布自由創作1\nWeek 05 (3/23)：第6章以函式模組化｜以函式整理SFML程式\nWeek 06 (3/30)：SFML整合週｜Unit 5：小球碰撞；自由創作1實作與諮詢\nWeek 07 (4/6)：兒童節補假，停課\nWeek 08 (4/13)：第二階段模擬考與檢討、期中複習\nWeek 09 (4/20)：期中考（第1–6章，兩階段）\nWeek 10 (4/27)：第7章陣列｜以陣列管理多顆球；生命遊戲\nWeek 11 (5/4)：第8章I/O檔案串流｜檔案讀取初始條件；自由創作1截止\nWeek 12 (5/11)：第9章例外處理與字串｜文字顯示、字型載入例外\nWeek 13 (5/18)：第10章指標｜動態產生與移除物件；公布自由創作2\nWeek 14 (5/25)：第11章類別簡介｜以類別重寫「球」\nWeek 15 (6/1)：第12章為類別增加功能｜以繼承區分不同物件\nWeek 16 (6/8)：期末考（第7–12章，兩階段）\nWeek 17 (6/15)：彈性學習（非同步遠距）：在AI協助下完成SFML自由創作2\nWeek 18 (6/22)：彈性學習（同步遠距）：線上作品展與同儕互評",
+    "scorePolicy": "期中考：30%（第9週，第1–6章，兩階段）\n期末考：30%（第16週，第7–12章，兩階段）\n每週測驗：15%（第2–11章共10次計分測驗之平均）\nSFML自由創作1：10%（第11週繳交）\nSFML自由創作2：15%（作品與講解影片10%＋彈性學習週同儕互評與線上參與5%）\n期中考、期末考於電腦教室斷網進行，分兩階段各1小時：第一階段閉書，單選50題；第二階段開書，單選15題，須實際編譯執行程式才能作答。考試成績為兩階段得分之平均。\n期中考與期末考比重將於第1週上課時確定。",
+    "materials": "Gary J. Bronson (2013). C++ for Scientists and Engineers, 4th ed., Cengage Learning. ISBN 978-1-133-18784-4（教科書，授課範圍第1–12章）\n教師依教科書逐章製作之中文投影片。\n軟體環境：Code::Blocks 20.03、WinLibs MinGW-w64、SFML 3.0（依教師提供之可攜式SFML專案流程建立）。",
+    "consultation": "上機實作時段可直接詢問教師與助教；第17週原上課時間於Microsoft Teams提供線上諮詢。其他時間請於Office Hour進行諮詢，並請事先以電子郵件預約：waltchen@ntut.edu.tw。",
+    "remarks": "本課程鼓勵使用AI學習與開發，但學生必須讀懂並能說明自己繳交的程式。上課實作與課後練習鼓勵使用AI；每週線上測驗請以自己的理解作答；SFML自由創作允許並鼓勵使用AI，須繳交對話紀錄；期中考、期末考禁止使用（教室斷網）。自由創作若與他人作品高度相似，或講解影片無法說明自己的程式，該次作品不予計分。考試作弊依學校規定處理。向AI詢問SFML程式時，請明確指定「SFML 3.0、C++17」。",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.\n● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG4：優質教育（Quality Education）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

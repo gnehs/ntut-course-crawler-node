@@ -1,0 +1,18 @@
+[
+  {
+    "teacher": "郭天穎",
+    "email": "tykuo@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=10981",
+    "latestUpdate": "2026-11-30 13:21:46",
+    "outline": "《數位影像處理實務》是一門以基礎理論結合實作應用為核心的課程，內容涵蓋影像處理中最重要且最常用的技術。本課程從影像基本概念與系統介紹開始，依序講解點運算、鄰域運算、離散傅立葉轉換與頻率域分析。接續介紹影像增強、影像復原以及影像分割等核心主題。\n\n課程著重於以程式實作理解演算法原理，搭配 MATLAB 完成影像處理任務，使學生能夠掌握空間域與頻率域的實作技巧。本課程特別適合修過《訊號與系統》與修過或正在修習《數位訊號處理》的學生，作為進入電腦視覺與人工智慧／機器學習影像領域的基礎",
+    "schedule": "Weeks 1-2: Ch00 - MATLAB\nWeeks 3-4: Ch01 - Introduction\nWeeks 5-6: Ch02 - Point Processing\nWeeks 7-8: Ch03 - Neighborhood Processing\nWeek 9 - Midterm exam\nWeeks 10-11 Ch04 - The Fourier Transform\nWeeks 12-13 Ch05 - Image Restoration (1)\nWeeks 14-15 Ch06 - Image Restoration (2)\nWeek 16 - Final exam\n\nIf there is more time left:\nCh07 - Image Segmentation (1)\nCh08 - Image Segmentation (2)\nCh09 - Mathematical morphology (1)\nCh10 - Mathematical morphology (2)\nCh11 - Colour processing\nCh12 - Image coding and compression",
+    "scorePolicy": "Midterm&Final: 20%+20%\nLab test/homework/quiz: 60%,\nAttendance: Must (deduction)\nExams:\nClosed book.",
+    "materials": "Textbook:\n(1) Handout\n(2) Digital Image Processing Using MATLAB, Gonzalez & Woods & Eddins, Prentice Hall.\n(3) Digital Image Processing, Gonzales & Woods, Addison Wisley\n(4) An Introduction to Digital Image Processing with Matlab, Alasdair McAndrew",
+    "consultation": "1. Ask in Line group (will be created after lectures start)\n2. E-mail to me or TA to ask questions or make appointments.\n3. Come to ask me or TA (綜科212) during office hours.",
+    "remarks": "1. 有加退選簽核或課程問題請email給我 tykuo@ntut.edu.tw，信件標題 [課程名稱]_班級_名字。\n2. 課程資料將由北科i學園plus或line群公布。\n3. 如果(像是之前疫情)無法實體上課，用Microsoft Teams於原定上課時間遠距上課，細節再另行Line公布，會彈性調整評分項目與配分比例。",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "無（None）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

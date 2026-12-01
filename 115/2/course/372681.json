@@ -1,0 +1,18 @@
+[
+  {
+    "teacher": "林郁修",
+    "email": "yhlin@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12275",
+    "latestUpdate": "2026-11-30 14:32:26",
+    "outline": "類神經網路具有universal approximation的特性（非線性函數近似器）；因此，其可被應用於控制器設計。另外，其也可被應用於解決分類/迴歸（函數近似）（時間序列建模與預測）問題。本課程內容包含：(1) 介紹，(2) 類神經網路，(3) 類神經網路應用於分類問題，(4) 類神經網路應用於迴歸（函數近似）問題以及(5) 應用。\nThis course covers important concepts and topics of Artificial Neural Networks (ANN) that can be developed and used to solve classification or function approximation problems. The outline of this course is given as follows. (1) Introduction, (2) ANN, (3) ANN applied in classification, (4) ANN applied in function approximation, and (5) Applications.",
+    "schedule": "(若授課教室非為電腦教室，同學可攜帶筆電; 於課堂練習，至多兩人一組)\n週次 主題說明 (課程內容依實際授課情況彈性調整)\n1 課程內容介紹與評分方式說明 (Overview of this course)\n2 基礎Python程式設計介紹\n3 AI介紹 (Introduction to IoT/AI/Machine Learning/Deep Learning) (含數據分析(監督式學習與非監督式學習)先備基礎)\n\n4 監督式學習 -- 感知器 (Perceptron) (I) (分類問題)\n5 監督式學習 -- 感知器 (Perceptron) (II)\n6 監督式學習 -- 感知器 (Perceptron) (III) (迴歸/函數近似問題) (Programming assignment #1)\n7 監督式學習 -- 感知器 (Perceptron) (IV)\n8 Programming assignment #1 Due / Oral presentation\n\n9 期中考(口頭報告) (mid-term paper reading report Due / Oral presentation)\n\n10 監督式學習 -- 多層感知器/倒傳遞類神經網路 (Multi-Layer Perceptron/Back-Propagation) (I) (分類問題)\n11 監督式學習 -- 多層感知器/倒傳遞類神經網路 (Multi-Layer Perceptron/Back-Propagation) (II)\n12 監督式學習 -- 多層感知器/倒傳遞類神經網路 (Multi-Layer Perceptron/Back-Propagation) (III) (迴歸/函數近似問題) (Programming assignment #2)\n13 監督式學習 -- 多層感知器/倒傳遞類神經網路 (Multi-Layer Perceptron/Back-Propagation) (IV)\n14 Programming assignment #2 Due / Oral presentation\n\n15 非監督式學習 -- k-Means clustering\n\n16 課程彈性調整\n17 期末專題/論文 I (口頭報告) (Term-/final-project or paper reading report Due / Oral presentation (Part I ))\n18 期末專題/論文 II (口頭報告) (Term-/final-project or paper reading report Due / Oral presentation (Part II))",
+    "scorePolicy": "- 學習總成績: 85起算\n- 作業 (assignments): 至多 +10 (Optional) (兩次/PPT only) (Two programming assignments: No assignment turned in late will be accepted)\n- 期末專題/論文報告 (term-/final-project report): 至多 +5 (Optional) (每人) (The term-/final project provides an opportunity for you to use tools/principles and techniques from class to build something interesting of your choice.)",
+    "materials": "教師自編教材/lecture notes (Lectures will be distributed through our University's iPlus-learning system)",
+    "consultation": "1. e-mail: yhlin@ntut.edu.tw\n2. 課程LINE群組 (於開學第二週創建並提供修課學生加入)",
+    "remarks": "",
+    "resources": "● 無 (None)",
+    "sdgs": "SDG7：可負擔的潔淨能源（Affordable and Clean Energy）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

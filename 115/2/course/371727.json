@@ -1,0 +1,18 @@
+[
+  {
+    "teacher": "莊嶸騰",
+    "email": "rtjuang@mail.ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12500",
+    "latestUpdate": "2026-11-30 20:48:09",
+    "outline": "本課程探討衛星通訊系統收發機設計，介紹衛星端與地球站通訊收發資料流。課程涵蓋的主題包括：通訊協定、通道編碼演算法、調變技術、多天線設計、軟體無線電技術、通訊數據機實現。通過這些主題的介紹，學生將了解衛星通訊收發機設計的技巧，並學習以軟體無線電實現通訊數據機。\nThis course discusses the design of transceivers for satellite communication systems and introduces the flow of data sent and received in communications between satellites and earth stations. Topics covered in the course include communication protocols, channel coding algorithms, modulation technology, multi-antenna design, software-defined radio technology, and the implementation of communication modem. Through the introduction of these topics, students will understand the techniques of satellite communication transceiver design and learn to implement communication modems using software-defined radios.",
+    "schedule": "第一週：課程介紹與衛星通訊系統概論\n第二週：衛星端與地球站收發機架構及收發資料流\n第三週：衛星通道特性與鏈路預算\n第四週：通訊協定（一）：協定架構與衛星通訊標準\n第五週：通訊協定（二）：資料鏈路層與封包處理\n第六週：通道編碼演算法（一）：區塊碼與迴旋碼\n第七週：通道編碼演算法（二）：Turbo 碼與 LDPC 碼\n第八週：調變技術（一）：PSK、QAM 與 APSK 調變\n第九週：期中報告\n第十週：調變技術（二）：載波同步、時序同步與解調\n第十一週：多天線設計（一）：陣列天線與波束成形\n第十二週：多天線設計（二）：MIMO 與分集技術\n第十三週：軟體無線電技術（一）：架構與硬體平台\n第十四週：軟體無線電技術（二）：開發工具與訊號處理實作\n第十五週：通訊數據機實現：發射端與接收端整合\n第十六週：期末報告\n\nWeek 1: Course Introduction and Overview of Satellite Communication Systems\nWeek 2: Transceiver Architecture and Data Flow of Satellite and Earth Station\nWeek 3: Satellite Channel Characteristics and Link Budget\nWeek 4: Communication Protocols (I): Protocol Architecture and Satellite Communication Standards\nWeek 5: Communication Protocols (II): Data Link Layer and Packet Processing\nWeek 6: Channel Coding Algorithms (I): Block Codes and Convolutional Codes\nWeek 7: Channel Coding Algorithms (II): Turbo Codes and LDPC Codes\nWeek 8: Modulation Techniques (I): PSK, QAM, and APSK Modulation\nWeek 9: Midterm Project Presentations\nWeek 10: Modulation Techniques (II): Carrier Synchronization, Timing Synchronization, and Demodulation\nWeek 11: Multi-Antenna Design (I): Antenna Arrays and Beamforming\nWeek 12: Multi-Antenna Design (II): MIMO and Diversity Techniques\nWeek 13: Software-Defined Radio Technology (I): Architecture and Hardware Platforms\nWeek 14: Software-Defined Radio Technology (II): Development Tools and Signal Processing Implementation\nWeek 15: Communication Modem Implementation: Transmitter and Receiver Integration\nWeek 16: Final Project Presentations",
+    "scorePolicy": "Midterm Report (30%)\nFinal Report (30%)\nHomework Assignments (20%)\nClass Participation (10%)\nOnline Learning (10%)",
+    "materials": "Use of self-made materials",
+    "consultation": "Office Hours\nor\nEmail: rtjuang@mail.ntut.edu.tw",
+    "remarks": "",
+    "resources": "● 無 (None)",
+    "sdgs": "無（None）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]
