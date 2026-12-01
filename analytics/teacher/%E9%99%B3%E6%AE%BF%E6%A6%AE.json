@@ -4,10 +4,36 @@
   "people": 4693,
   "rates": {
     "all": "1.36",
-    "recent5Years": "0.55",
-    "recent3Years": "0.18"
+    "recent5Years": "0.38",
+    "recent3Years": "0.00"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電子學(一)",
+        "en": "Electronics (I)"
+      },
+      "id": "369542",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "電子學實習(一)",
+        "en": "Electronics Lab. (I)"
+      },
+      "id": "369543",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "電子學(一)",

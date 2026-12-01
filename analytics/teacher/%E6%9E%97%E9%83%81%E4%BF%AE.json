@@ -4,10 +4,88 @@
   "people": 1620,
   "rates": {
     "all": "1.23",
-    "recent5Years": "1.25",
-    "recent3Years": "0.85"
+    "recent5Years": "1.07",
+    "recent3Years": "1.05"
   },
   "course": [
+    {
+      "name": {
+        "zh": "科技英文寫作",
+        "en": "Technical English Writing"
+      },
+      "id": "371271",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "邊緣運算與智慧機械",
+        "en": "Edge Computing and Intelligent Machinery"
+      },
+      "id": "373117",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "類神經網路",
+        "en": "Neural Network"
+      },
+      "id": "372681",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "進修部"
+    },
+    {
+      "name": {
+        "zh": "科技英文寫作",
+        "en": "Technical English Writing"
+      },
+      "id": "371271",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "類神經網路",
+        "en": "Neural Network"
+      },
+      "id": "372681",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "邊緣運算與智慧機械",
+        "en": "Edge Computing and Intelligent Machinery"
+      },
+      "id": "373117",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
     {
       "name": {
         "zh": "機器學習",

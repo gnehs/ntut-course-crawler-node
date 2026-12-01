@@ -5,9 +5,35 @@
   "rates": {
     "all": "1.80",
     "recent5Years": "1.80",
-    "recent3Years": "1.72"
+    "recent3Years": "1.40"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電子商務",
+        "en": "Electronic Commerce"
+      },
+      "id": "368950",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "人工智慧跨域經營管理之應用",
+        "en": "Application of artificial intelligence in cross-domain management"
+      },
+      "id": "369520",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "人工智慧跨域商情預測之應用",

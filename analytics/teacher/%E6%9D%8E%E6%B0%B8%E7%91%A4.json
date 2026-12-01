@@ -4,10 +4,23 @@
   "people": 258,
   "rates": {
     "all": "9.30",
-    "recent5Years": "11.37",
-    "recent3Years": "17.19"
+    "recent5Years": "12.88",
+    "recent3Years": "30.30"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電工原理及實驗",
+        "en": "Electrical Engineering Principles and Lab."
+      },
+      "id": "369683",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "數位電路",

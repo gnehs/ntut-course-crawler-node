@@ -4,10 +4,88 @@
   "people": 4484,
   "rates": {
     "all": "3.30",
-    "recent5Years": "3.04",
-    "recent3Years": "2.30"
+    "recent5Years": "2.99",
+    "recent3Years": "2.35"
   },
   "course": [
+    {
+      "name": {
+        "zh": "專題討論(A)",
+        "en": "Engineering Seminar"
+      },
+      "id": "370352",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "演算法分析與設計",
+        "en": "Design and Analysis of Computer Algorithms"
+      },
+      "id": "371739",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "進階C語言實務",
+        "en": "Advanced C programming"
+      },
+      "id": "373377",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "進修部"
+    },
+    {
+      "name": {
+        "zh": "專題討論(A)",
+        "en": "Engineering Seminar"
+      },
+      "id": "370352",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "演算法分析與設計",
+        "en": "Design and Analysis of Computer Algorithms"
+      },
+      "id": "371739",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "進階C語言實務",
+        "en": "Advanced C programming"
+      },
+      "id": "373377",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
     {
       "name": {
         "zh": "實務專題(一)",

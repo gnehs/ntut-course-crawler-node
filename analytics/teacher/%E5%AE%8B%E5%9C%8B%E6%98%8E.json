@@ -4,10 +4,101 @@
   "people": 12782,
   "rates": {
     "all": "0.95",
-    "recent5Years": "1.40",
-    "recent3Years": "1.48"
+    "recent5Years": "1.37",
+    "recent3Years": "1.44"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電子學(二)",
+        "en": "Electronics (II)"
+      },
+      "id": "369582",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "混波積體電路設計",
+        "en": "Mixed-mode IC Design"
+      },
+      "id": "370306",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "電腦輔助積體電路系統設計實務",
+        "en": "Computer-Aided VLSI System Design and Practice"
+      },
+      "id": "373394",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "類比積體電路設計",
+        "en": "Analog IC Design"
+      },
+      "id": "373269",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "進修部"
+    },
+    {
+      "name": {
+        "zh": "混波積體電路設計",
+        "en": "Mixed-mode IC Design"
+      },
+      "id": "370306",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "類比積體電路設計",
+        "en": "Analog IC Design"
+      },
+      "id": "373269",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
+    {
+      "name": {
+        "zh": "電腦輔助積體電路系統設計實務",
+        "en": "Computer-Aided VLSI System Design and Practice"
+      },
+      "id": "373394",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
+    },
     {
       "name": {
         "zh": "電子學(一)",

@@ -4,10 +4,36 @@
   "people": 5407,
   "rates": {
     "all": "1.83",
-    "recent5Years": "2.24",
-    "recent3Years": "2.42"
+    "recent5Years": "2.38",
+    "recent3Years": "2.91"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電化學",
+        "en": "Electrochemistry"
+      },
+      "id": "369209",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "工程數學(二)",
+        "en": "Engineering Mathematics (II)"
+      },
+      "id": "369240",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "反應工程",

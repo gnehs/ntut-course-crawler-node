@@ -4,10 +4,23 @@
   "people": 1803,
   "rates": {
     "all": "0.67",
-    "recent5Years": "1.03",
-    "recent3Years": "0.95"
+    "recent5Years": "1.19",
+    "recent3Years": "0.75"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電子商務網站設計",
+        "en": "E-commerce website design"
+      },
+      "id": "369385",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "雲端應用程式開發與應用",

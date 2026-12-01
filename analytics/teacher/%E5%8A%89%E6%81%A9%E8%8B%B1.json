@@ -4,10 +4,23 @@
   "people": 400,
   "rates": {
     "all": "5.50",
-    "recent5Years": "5.86",
+    "recent5Years": "6.48",
     "recent3Years": "5.23"
   },
   "course": [
+    {
+      "name": {
+        "zh": "韓文(二)",
+        "en": "Korean (II)"
+      },
+      "id": "369503",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "韓文(一)",

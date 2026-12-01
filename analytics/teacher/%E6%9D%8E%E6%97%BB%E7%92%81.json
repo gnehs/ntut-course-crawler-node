@@ -4,10 +4,49 @@
   "people": 3605,
   "rates": {
     "all": "0.19",
-    "recent5Years": "0.16",
-    "recent3Years": "0.18"
+    "recent5Years": "0.12",
+    "recent3Years": "0.20"
   },
   "course": [
+    {
+      "name": {
+        "zh": "電腦輔助化學工程（二）",
+        "en": "Computer-Aided Chemical Engineering (II)"
+      },
+      "id": "368455",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "人工智慧概論與計算機程式",
+        "en": "Introduction to Artificial Intelligence and Computer Programming"
+      },
+      "id": "370167",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "工程模擬工具的開發",
+        "en": "Development of Simulation Tools for Engineering"
+      },
+      "id": "373504",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "程序設計",

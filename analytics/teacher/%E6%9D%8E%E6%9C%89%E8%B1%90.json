@@ -4,10 +4,36 @@
   "people": 6689,
   "rates": {
     "all": "1.90",
-    "recent5Years": "3.64",
-    "recent3Years": "1.17"
+    "recent5Years": "3.11",
+    "recent3Years": "1.16"
   },
   "course": [
+    {
+      "name": {
+        "zh": "結構矩陣分析",
+        "en": "Matrix Structural Analysis"
+      },
+      "id": "368606",
+      "courseType": "★",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
+    {
+      "name": {
+        "zh": "工程靜力學",
+        "en": "Engineering Statics"
+      },
+      "id": "369911",
+      "courseType": "▲",
+      "people": "0",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "main"
+    },
     {
       "name": {
         "zh": "工程材料",
