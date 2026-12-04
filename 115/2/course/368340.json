@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "張文中",
+    "email": "wchang@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11007",
+    "latestUpdate": "2026-12-03 19:53:12",
+    "outline": "Robotics course is offered to junior or senior undergraduate students interested in learning fundamentals of robotics. In addition to lectures on robotic manipulation, oral presentations and reports on robotics papers are required. Main topics in the course are as follow.\n機器人學適合對機器人領域有興趣的大三或大四大學生修習，除教授機器人學相關學習內容外，鼓勵修課同學閱讀相關論文並演示簡報與撰寫報告，課程相關主題如下：\n1. Spatial descriptions and transformations 空間描述與數學轉換\n2. Manipulator kinematics 機械臂運動學\n3. Manipulator inverse kinematics 機械臂反向運動學\n4. EKF-SLAM 擴展卡爾曼濾波器同步定位與建圖\n5. Paper presentation and report 論文簡報與書面報告。\n\nCourse handouts will be available via iStudy web. A number of homework questions, based on problem sets in the textbook, will be assigned for students to complete in class in an open-book fashion. Each student is required to make an oral presentation and submit a report based on a technical paper in related topics.\n本課程於每週課前公布講義於北科i學園+，修課同學將於課堂中開卷完成特選作業問題，藉以評估作業及學習狀況。期末簡報應研讀相關論文、撰寫書面報告並於課堂上口頭報告。",
+    "schedule": "Tentative schedule 暫定課程進度\n1 02/23&02/25 簡介 Introduction\n2 03/02&03/04 空間描述Spatial descriptions\n3 03/09&03/11 轉換 Transformations\n4 03/16&03/18 方向表示 Representations for orientation\n5 03/23&03/25 連桿描述 Link description\n6 03/30&04/01 連桿座標系統 Affixing frames to links\n7 04/06&04/08 連桿轉換 Link transformations\n8 04/13&04/15 順向運動學範例 Forward kinematics examples\n9 04/20&04/22 期中考 Midterm examination\n10 04/27&04/29 代數與幾何解 Algebraic vs geometric solutions\n11 05/04&05/06 皮珀的解決方案 Pieper’s solution\n12 05/11&05/13 雅可比速度 Jacobians for velocities\n13 05/18&05/20 擴展卡爾曼濾波器Extended Kalman Filter\n(05/20運動會補假)\n14 05/25&05/27 運動與測量及擴展卡爾曼濾波器同步定位與建圖\nMotion And Measurement and EKF-SLAM\n15 06/01&06/03 期末簡報 Final presentations (1/2)\n16 06/08&06/10 期末簡報 Final presentations (2/2)\n\nPS: The contents and order of lectures and final presentations will be adjusted according to actual needs上述授課與期末簡報之順序將因應實際狀況調整",
+    "scorePolicy": "The final grade will be a weighted average of class participation 10%, in-class open-book homework quizzes 20%, midterm 30%, paper presentation and report 30%, flexible learning reports 10%, and in-class performance credits evaluated by Professor. 學期成績權重比例：出席10%，課堂開卷作業20%，期中考30%，論文簡報與書面報告30 %，彈性學習報告10%及授課教授評估課堂表現之額外調整。",
+    "materials": "1. Introduction to Robotics: Mechanics and Control 4th Edition, John J. Craig, Pearson Education.",
+    "consultation": "Prof. Wen-Chung Chang 張文中 教授\n(02)27712171 Ext. 2125, wchang@ntut.edu.tw\nOffice hours: Check official EE website\nTA: Mr. Chun-Cheng Chuang 莊竣程\n(02)27712171 Ext. 2130, t115318141@ntut.edu.tw",
+    "remarks": "Course lectures are given in Chinese. 本課程為中文授課。\nAll announcements will be made via iStudy website. Class group via Line will be established in the first class where students are required to sign in with related contact information. 所有課程相關訊息將公告於北科i學園+、並於第一週上課時成立課程Line群組並請提供相關聯絡資訊。\nCourse lecture notes can only be downloaded via iStudy website and are protected under the Intellectual Property law. Lecture notes are NOT freely distributed. 課程講義可於iStudy網站下載，請尊重智慧財產權，不可散布課程相關檔案及文件。",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

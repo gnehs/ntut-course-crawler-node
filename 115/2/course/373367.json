@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "吳亦超",
+    "email": "alanwu@ntut.edu.tw",
+    "latestUpdate": "2026-12-04 13:37:07",
+    "outline": "This course focuses on deployable healthcare use cases and trains students to build smart healthcare assistants with large language models (LLMs) through reproducible, measurable experiments. Students start with task definition and prompt-engineering labs, translating healthcare data into clear model input/output specifications and running controlled comparisons for correctness, consistency, and readability. The course then covers healthcare text processing and de-identification (data cleaning, sensitive-field masking, and governance) to meet privacy and compliance needs. Core modules emphasize Retrieval-Augmented Generation (RAG), including document chunking, embedding-based indexing, retrieval tuning, and evidence-cited answers to improve traceability and reduce hallucinations. Reliability and security are addressed via compact test sets, error attribution, prompt-injection testing, and refusal-policy design. The course ends with a 6-hour capstone demo and presentation, requiring exe",
+    "schedule": "Week 1: Introduction to Large Language Model Applications for Smart Healthcare\nWeek 2: Unique Nature of Medical Settings and Prompt Engineering\nWeek 3: Retrieval-Augmented Generation (RAG) and the Construction of Medical Knowledge Bases\nWeek 4: Fine-tuning, Agents, and Medical Ethics Assessment\nWeek 5: Paper Presentation\nWeek 6: Special Lecture\nWeek 7: Holiday\nWeek 8: Project Demo and Presentation",
+    "scorePolicy": "1. Homework (Include Quiz, Attendance, and Paper Presentation): 40%\n3. Special Lecture: 10%\n4. Project: 40%\n5. Flexible Learning: 10%",
+    "materials": "自編教材",
+    "consultation": "Email: alanwu@ntut.edu.tw",
+    "remarks": "The course schedule may be slightly adjusted based on actual progress in class.",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG1：消除貧窮（No Poverty）\nSDG2：消除飢餓（Zero Hunger）\nSDG4：優質教育（Quality Education）\nSDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "江佩穎",
+    "email": "peiyingc@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-02 15:41:22",
+    "outline": "本課程旨在建立學生的電腦圖學基礎，並透過 OpenGL 程式設計，培養開發三維互動圖形程式的能力。課程從 OpenGL 開發環境建置、基本繪圖與輸入互動入門，逐步介紹多邊形網格、幾何變換、階層式建模、視角與投影、光柵化、光照與著色、紋理映射，以及曲線與筆畫繪製。課程結合理論講授與程式實作，並透過期中專題與期末成果展示，引導學生將所學應用於三維互動場景的設計與呈現。",
+    "schedule": "Week01. Course Introduction , OpenGL setup\nWeek02. What is Computer Graphics\nWeek03. Basic OpenGL / Input and Interaction\nWeek04-5. Polygonal Meshes , Transformation, Hierarchical Modeling\nWeek06-7.Viewing & Projection\nWeek08. Midterm Project\nWeek09~10. Rasterization\nWeek\b11~Week12. Lighting & Shading\nWeek12~13. Texture mapping\nWeek14~15. Curve & Stroke\nWeek16. Final Project Demo",
+    "scorePolicy": "OpenGL weekly lab assignments 40%\nMidterm Project 20%\nMini task 10%\nFinal Project Phrase1 20%\nFinal Project Phrase2 10%",
+    "materials": "1. Interactive Computer Graphics: A Top-Down Approach with Shader-Based OpenGL (5th or 6th Edition)\n2. OpenGL SuperBible: Comprehensive Tutorial and Reference (5th/6th Edition)\n3.OpenGL Programming Guide: The Official Guide to Learning OpenGL, Versions 3.0 and 3.1 (7th Edition)",
+    "consultation": "Office Hour: Monday, Tuesday & Wednesday 5-7PM,\nMake Appointment first",
+    "remarks": "",
+    "resources": "● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.\n● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG17：夥伴關係（Partnerships for the Goals）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "宋國明",
+    "email": "gmsung@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11009",
+    "latestUpdate": "2026-12-03 11:37:27",
+    "outline": "Students will learn how to design VLSI circuits and systems based on a standard VLSI system design flow, where various electronic design automation (EDA) tools will be used extensively in the semester. Those EDA tools includes analog and digital circuits and systems. The main purpose of this course includes the following:\n1. VLSI Introduction.\n2. Manufacturing Process.\n3. MOSFET Devices.\n4. MOSFET Wires.\n5. Hspice Software.\n6. Hspice Simulation.\n7. Analog IC Layout and Practice.\n8. Verilog-HDL.\n9. Synthesis.\n10. Design for Testability and Automatic Test Pattern Generation.\n11. Static Timing Analysis.\n12. Placement and Routing.\n13. Design Rule Check, Layout Versus Schematic.\n14. Layout Parasitic Extraction and Simulation.\n15. Design Verification.\n16. Project Presentation.",
+    "schedule": "Week 1 Manufacturing Process.\nWeek 2 MOSFET Devices.\nWeek 3 MOSFET Wires.\nWeek 4 Hspice Software.\nWeek 5 Hspice Simulation.\nWeek 6 Hspice Examples\nWeek 7 Analog IC Layout and Practice.\nWeek 8 Mid-term Examination\nWeek 9 Verilog-HDL.\nWeek 10 Synthesis.\nWeek 11 Design for Testability and Automatic Test Pattern Generation.\nWeek 12 Static Timing Analysis.\nWeek 13 Placement and Routing.\nWeek 14 Design Rule Check, Layout Versus Schematic.\nWeek 15 Layout Parasitic Extraction and Simulation.\nWeek 16 Final Examination\nFlexible Weeks 17-18 ADS Software and Examples",
+    "scorePolicy": "(1). General Performance 10%.\n(2). Homework 20%.\n(3). Midterm exam 30% (Open book).\n(3). Final exam 40%.",
+    "materials": "Neil H. E. Weste and David Harris, “CMOS VLSI Design－A Circuit and System Perspective,”Third Edition, 2005. 偉明圖書有限公司 (www.wmbook.com.tw, TEL：2363-8586, 2363-6567, ISBN：0-321-14901-7)",
+    "consultation": "Room 317, Mix-technological Building.",
+    "remarks": "1. Weeks 17-18 are flexible weeks.\n2. Please complete the circuit simulation with AI.\n3. Teacher Information: Tel:(02)27712171#2121, 0939-941496, gmsung@ntut.edu.tw.",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG3：良好健康和福祉（Good Health and Well-being）\nSDG4：優質教育（Quality Education）\nSDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

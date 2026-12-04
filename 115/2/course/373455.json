@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "張致遠",
+    "email": "tofar@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-04 15:06:54",
+    "outline": "本課程之教學目標在使學生瞭解數位訊號處理的理論基礎及其應用技巧。課程內容包含：(1)離散傅立葉轉換及快速傅立葉轉換 (2)Z-轉換在信號處理上之應用 (3)相關函數，迴旋積分及其應用 (4)FIR數位濾波器設計 (5)IIR數位濾波器設計 (6)適應性訊號處理介紹 (7)工程應用及實例研討。\nThis course introduces the basic theory of digital signal processing and its application. The course outline includes: (1) Discrete-time Fourier Transform and Fast Fourier Transform (2) Z-Transform and its application (3) Correlation Fucntion, Convoluation Integral and its application (4) FIR digital filter design (5) IIR Digital Filter Desgin (6) Adaptive Signal Processing (7) Practical Application",
+    "schedule": "Weeks 1-4 Introduction and Backgrounds\nWeeks 5-8 Spectrum Representation\nWeeks 9-12 Sampling and Aliasing\nWeeks 13-14 FIR Filters\nWeeks 15-16 DTFT & Z-Transform",
+    "scorePolicy": "Midterm & Fianl Exam: 65%\nAssignments: 25%\nClass participation: 10%",
+    "materials": "DSP First (2nd edition), by James H. McClellan, Ronald W. Schafer, and Mark A. Yoder, Pearson 2017",
+    "consultation": "E-mail 聯絡授課教師 (tofar@mail.ntut.edu.tw) 約定諮詢時間",
+    "remarks": "",
+    "resources": "● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.\n● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.\n● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG4：優質教育（Quality Education）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG10：減少不平等（Reduced Inequalities）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

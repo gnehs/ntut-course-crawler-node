@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "李志鴻",
+    "email": "cl4e@mail.ntut.edu.tw",
+    "latestUpdate": "2026-12-04 18:12:11",
+    "outline": "本課程為研究所三學分選修課，可採全英語授課，結合理論、ANSYS操作、案例與專題，培養半導體封裝熱機械分析、材料建模及工程判斷能力。課程先建立有限元素法與建模基礎，涵蓋幾何處理、模型簡化、材料性質、載重與邊界條件、元素選擇、網格品質及收斂分析，並以靜態結構與穩態熱分析練習結果判讀。進階內容包括熱膨脹不匹配引起的熱應力與翹曲、熱機械耦合、界面接觸及非線性分析。應用涵蓋打線、覆晶、BGA、CSP與扇出型封裝，介紹多尺度與子模型技術、銲點疲勞、黏彈性、塑性、潛變及應力鬆弛，透過溫度循環、參數化與敏感度分析評估材料與結構對可靠度的影響。學生以案例及個人或分組專題整合分析流程，提出模型假設、結果與設計改善建議，並透過期中筆試與建模實作及期末綜合考試評量。修課後應能建立封裝有限元素模型、辨識熱機械問題、評估模擬可信度與適用限制，並以專業英語溝通分析成果，支援研究及產業實務。\nThis three-credit graduate elective can be taught entirely in English. It combines theory, ANSYS practice, case studies, and projects to develop students’ abilities in thermo-mechanical analysis, material modeling, and engineering judgment for semiconductor packaging. The course first establishes foundations in the finite element method and modeling, covering geometry preparation, model simplification, material properties, loads and boundary conditions, element selection, mesh quality, and convergence analysis. Students practice interpreting results through static structural and steady-state thermal analyses. Advanced topics include thermal stress and warpage caused by thermal expansion mismatch, thermo-mechanical coupling, interface contact, and nonlinear analysis. Applications cover wire-bond, flip-chip, BGA, CSP, and fan-out packaging. The course introduces multiscale modeling, submodeling, solder joint fatigue, viscoelasticity, plasticity, creep, and stress relaxation. Temperature",
+    "schedule": "Week 單元主題（中文） Topic (English)\n1 有限元素法與 ANSYS 操作環境簡介 Introduction to the Finite Element Method and the ANSYS Environment\n2 幾何模型建立與匯入 Geometry Creation and Import\n3 網格劃分基礎 Meshing Fundamentals\n4 材料力學簡介 Introduction to Mechanics of Materials\n5 基本結構力學分析範例 Examples of Basic Structural Mechanics Analysis\n6 熱傳學簡介 Introduction to Heat Transfer\n7 基本熱傳分析範例 Examples of Basic Heat Transfer Analysis\n8 期中考 Midterm Examination\n9 半導體封裝簡介 Introduction to Semiconductor Packaging\n10 半導體封裝的熱機耦合分析 Thermomechanical Coupling Analysis in Semiconductor Packaging\n11 翹曲與封裝層級變形 Warpage and Package-Level Deformation\n12 案例研討：覆晶封裝分析 Case Study: Flip-Chip Package Analysis\n13 案例研討：球柵陣列（BGA）與扇出型封裝分析 Case Study: BGA and Fan-Out Package Analysis\n14 半導體封裝的接觸與非線性分析 Contact and Nonlinear Analysis in Semiconductor Packaging\n15 失效指標與設計評估指標 Failure Indicators and Design Evaluation Metrics\n16 期末考 Final Examination\n17 彈性學習 Flexible Learning\n18 繳交期末專題書面報告 Submission of the Final Written Project Report",
+    "scorePolicy": "| Assignments | 20% |\n| Midterm Examination | 30% |\n| Final Exaimination | 40% |\n| Flexible Learning (Written Project Report) | 10% |",
+    "materials": "Teacher's slides",
+    "consultation": "Place: Room 714-2, Integrated Technology Complex\nTime: Fri:8:00-12:00",
+    "remarks": "",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "SDG4：優質教育（Quality Education）\nSDG8：尊嚴就業與經濟發展（Decent Work and Economic Growth）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

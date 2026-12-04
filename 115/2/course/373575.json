@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "范育成",
+    "email": "skystar@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11246",
+    "latestUpdate": "2026-12-02 23:14:30",
+    "outline": "本課程以數位積體電路晶片下線（tape-out）為目標，從設計規格分析、RTL 設計與功能驗證，到邏輯合成、靜態時序分析、晶片布局、時脈樹合成、佈局繞線及實體驗證的完整設計流程。學生將以專題方式進行設計，學習設定設計限制、分析與改善晶片面積、效能及功耗（PPA），並執行設計規則檢查（DRC）、布局與電路圖比對（LVS）及下線前檢查。課程著重設計工具操作、問題分析、團隊合作與成果報告，使學生了解數位晶片從 RTL 到晶片下線的整合流程，並具備參與晶片下線專案的實務能力。\nThis project-based course guides students through the digital integrated circuit (IC) tape-out process, from design specification analysis, RTL design, and functional verification to logic synthesis, static timing analysis, floor-planning, clock tree synthesis, placement and routing, and physical verification. Students will complete a design project, define design constraints, analyze and optimize power, performance, and area (PPA), and perform design rule checking (DRC), layout-versus-schematic (LVS) verification, and pre-tape-out checks. The course emphasizes hands-on EDA tool use, problem-solving, teamwork, and technical reporting. By the end of the course, students will understand the cell-based design flow from RTL to physical layout and gain practical experience relevant to digital IC tape-out projects.",
+    "schedule": "設計規格分析\nRTL 設計與功能驗證\n邏輯合成\n靜態時序分析\n晶片布局\n時脈樹合成\n佈局繞線及實體驗證\n下線報告準備",
+    "scorePolicy": "晶片設計報告 100%",
+    "materials": "1. TSRI課程教材\n2. 自編教材",
+    "consultation": "Office Hour: Mon. 345678",
+    "remarks": "",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG4：優質教育（Quality Education）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]
