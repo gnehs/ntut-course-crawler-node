@@ -4,6 +4,11 @@
     "link": "Subj.jsp?format=-3&year=115&sem=2&code=10",
     "class": [
       {
+        "id": "79",
+        "name": "適應體育",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=79"
+      },
+      {
         "id": "158",
         "name": "體育選修",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=158"
@@ -230,9 +235,39 @@
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=2038"
       },
       {
+        "id": "2396",
+        "name": "國際觀培養(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2396"
+      },
+      {
+        "id": "2397",
+        "name": "創新創業(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2397"
+      },
+      {
         "id": "2561",
         "name": "工程學院(大)",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=2561"
+      },
+      {
+        "id": "2767",
+        "name": "電資學院(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2767"
+      },
+      {
+        "id": "2768",
+        "name": "人文與社會科學學院(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2768"
+      },
+      {
+        "id": "2772",
+        "name": "機電學院(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2772"
+      },
+      {
+        "id": "3004",
+        "name": "設計學院(大)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=3004"
       },
       {
         "id": "3689",
@@ -285,9 +320,19 @@
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=3233"
       },
       {
+        "id": "2398",
+        "name": "創新創業(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2398"
+      },
+      {
         "id": "2595",
         "name": "工程學院(研)",
         "link": "Subj.jsp?format=-4&year=115&sem=2&code=2595"
+      },
+      {
+        "id": "2882",
+        "name": "電資學院(研)",
+        "link": "Subj.jsp?format=-4&year=115&sem=2&code=2882"
       }
     ],
     "category": "校院級"
