@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "張世豪",
+    "email": "sh.chang@ntut.edu.tw",
+    "latestUpdate": "2026-12-07 13:06:01",
+    "outline": "本課程旨在深入探討現代網路安全的核心典範——零信任架構（Zero Trust Architecture, ZTA）。課程內容涵蓋零信任的基本原則「永不信任，始終驗證」，並詳細解析身分鑑別、設備狀態驗證、微隔離（Micro-segmentation）、以及動態存取控制等核心技術。學生將學習如何從傳統的邊界防禦轉變為以資源防護為中心的資安架構，並透過實務案例與國際標準（如 NIST SP 800-207），掌握企業數位轉型與雲端環境下的安全佈署策略。\nThis course delivers a comprehensive exploration of the modern cybersecurity paradigm—Zero Trust Architecture (ZTA). Based on the core principle of \"never trust, always verify,\" the curriculum analyzes key technologies includes identity authentication, device posture assessment, micro-segmentation, and dynamic access control. Students will learn how to transition from traditional perimeter-based defense to resource-centric security frameworks. Through case studies and international standards such as NIST SP 800-207, this course equips students with the strategic skills required to design and deploy zero trust models in corporate digital transformation and cloud environments.",
+    "schedule": "第一週: 零信任原理與研究導論\n第二週: 資產、資料流與威脅模型\n第三週: 零信任參考架構與文獻分類\n第四週: 身分驗證與存取流程\n第五週: 設備身分與訊號可信度\n第六週: 政策即程式碼與授權模型\n第七週: 存取閘道與架構整合\n第八週: 期中個人評量與回饋\n第九週: 資料保護與量測方法\n第十週: 可視性與持續風險評估\n第十一週: 撤銷、故障與韌性\n第十二週: 工作負載身分與授權一致性\n第十三週: 成熟度、導入與文獻辯論\n第十四週: 重現性與研究效度審查\n第十五週: 研究專題發表與口試（一）\n第十六週: 研究專題發表與口試（二）\n第十七週: 成熟度、導入與文獻\n第十八週: 重現性與研究效度審查",
+    "scorePolicy": "閱讀準備與研討參與 10%\n論文研讀與報告 25%\n四次實驗作業 20%\n期中個人評量 15%\n期末研究專題 30%",
+    "materials": "[1] R. Rais, C. Morillo, E. Gilman, and D. Barth, Zero Trust Networks: Building Secure Systems in Untrusted Networks, 2nd ed. O’Reilly Media, 2024.\nO’Reilly 教科書\n[2] S. Rose, O. Borchert, S. Mitchell, and S. Connelly, Zero Trust Architecture, NIST SP 800-207, Aug. 2020. doi: 10.6028/NIST.SP.800-207.\n[3] Cybersecurity and Infrastructure Security Agency, Zero Trust Maturity Model, Version 2.0, Apr. 2023.",
+    "consultation": "Email，校內電話",
+    "remarks": "",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "SDG1：消除貧窮（No Poverty）\nSDG4：優質教育（Quality Education）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

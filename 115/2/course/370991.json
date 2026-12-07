@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "邱志洲",
+    "email": "chih3c@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=10936",
+    "latestUpdate": "2026-12-07 08:23:38",
+    "outline": "本課程將介紹基於神經網路的深度學習技術及其在商情預測上之應用， 主要內容包括：（1）深度學習和神經網路的基本概念和演算法；（2）深度學習的主流結構、啟動函數及正則化技術；（3）電腦視覺與自然語言處理技術應用案例；（4）深度學習主流結構的商情預測應用。通過課程的學習，同學們可瞭解神經網路基本概念；掌握深度學習中主要網路結構的基本概念和相關演算法；瞭解具體應用領域的背景知識；應用相關深度學習技術於商情預測。\nThis course will give a full picture of deep learning techniques and its application in business forecasting. Content includes: (1) basic concepts and algorithms of deep learning and neural networks; (2) popular network structures, activation functions, and regularization techniques; (3) principle and applications of computer vision and natural language processing. (4) applications of popular network structures in business forecasting. By learning this course, students will consolidate the basic concepts of neural networks; master the basic concepts and related algorithms of the main network structure in deep learning; understand the background knowledge of deep learning techniques with specific application fields; and understanding how to apply the main network structure in business forecasting.",
+    "schedule": "1(02/23) 課程簡介\n2(03/02) MLP神經網路概念與訓練\n3(03/09) MLP商情預測案例\n4(03/16) 卷積神經網路(CNN)\n5(03/23) CNN商情預測案例\n6(03/30) 循環神經網路(RNN)\n7(04/06) 補假\n8(04/13) RNN商情預測案例\n9(04/20) Midterm\n10(04/27) 長短時記憶網(LSTM)\n11(05/04) LSTM商情預測案例\n12(05/11) GRU +商情預測案例\n13(05/18) 自然語言處理(BERTopic)+ 案例\n14(05/25) The OpenAI/Hugging Face attack\n15(06/01) Replit AI deleted production dbase SaaStr\n16(06/08) Final exam\n17(06/15) Project presentation (video)\n18(06/22) Project presentation (video)",
+    "scorePolicy": "Midterm/Final Exam 25%/25%\nProject & Presentation 25%\nAssignments 25%",
+    "materials": "Christopher Bishop. Pattern Recognition and Machine Learning. Springer Press.\nLi Deng and Dong Yu. Deep Learning Methods and Applications. Now Publisher. http://research.microsoft.com/pubs/219984/BOOK2014.pdf\nYoshua Bengio. Learning Deep Architectures for AI. Now Publisher.\nIan Goodfellow and Yoshua Bengio and Aaron Courville. Deep Learning. MIT Press. http://www.deeplearningbook.org/\n周志華《機器學習》清華大學出版社，2016.",
+    "consultation": "1. Office hour 詢問\n2. Google meet 遠距討論\n3. Line group 群組訊息分享及討論",
+    "remarks": "",
+    "resources": "● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.\n● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG5：性別平等（Gender Equality）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG11：永續城市與社區（Sustainable Cities and Communities）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

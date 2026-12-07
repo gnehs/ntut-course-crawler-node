@@ -14,5 +14,21 @@
     "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG12：負責任的消費與生產（Responsible Consumption and Production）",
     "aiUsage": "",
     "foreignLanguageTextbooks": true
+  },
+  {
+    "teacher": "蔣欣翰",
+    "email": "hsinhan1001@gmail.com",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12354",
+    "latestUpdate": "2026-12-06 18:47:18",
+    "outline": "車輛控制實驗內容包括: (1)利用Matlab/Simulink設計控制器；(2)輸入/輸出訊號處理；(3)車輛控制應用實務。學生將學習車輛控制的基本要求，並練習如何應用適當工具設計與實踐控制器，課程著重學生實作演練。\nThis course aims to train students in understanding the fundamental vehicle control requirements, and utilizing tools to design and implement the controller. Topics include: (1) Controller design using Matlab/Simulink, (2) Input/output signal processing, and (3) Practical application of vehicle control.",
+    "schedule": "1. MATLAB(loop; matrix computation;)\n2. MATLAB(root locus; bode plot; sisotool;)\n3. Simulink(Basic)\n4. Simulink(Point mass simulation)\n5. Simulink(Stateflow)\n6. Simulink Toolbox for TI CCS\n7. Simulink Real-Time\n8. Simulink Toolbox for TI(PWM ECAP 馬達驅動器)\n9. 七段顯示器、馬達轉速控制\n10. 雷達應用\n11. 轉向機控制\n12. 相機應用\n13. ROS環境介紹、Final Review\n14. ROS Using for AUTOCAR\n15. Self-driving Design for AUTOCAR\n16. Final Project Evaluation",
+    "scorePolicy": "課堂作業：60%\nFinal Project程式與小車測試影片：5%\nFinal Project程式課堂抽問重點：15%\nFinal Project Evaluation (現場測試小車性能)：10%\n出缺席:10%",
+    "materials": "Feedback Control of Dynamic Systems, by G.F. Franklin, J.D. Powell, and A. Emami-Naeini, Pearson, 8th edition.\nMATLAB/Simulink: http://www.mathworks.com/help/\nPC based: http://www.mathworks.com/products/simulink-real-time/\nDSP: http://www.mathworks.com/hardware-support/ti-c2000.html\nFreescale: http://www.mathworks.com/hardware-support/frdm-kl25z.html",
+    "consultation": "課程資訊網：i學園\n任課教師連絡方式：\n電子郵件：hsinhan@mail.ntut.edu.tw\n校內分機：3615",
+    "remarks": "",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）\nSDG12：負責任的消費與生產（Responsible Consumption and Production）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
   }
 ]

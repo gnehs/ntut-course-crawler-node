@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "王正豪",
+    "email": "jhwang@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11297",
+    "latestUpdate": "2026-12-05 13:55:21",
+    "outline": "1. Process Management\n2. Synchronization\n3. Memory Management\n4. Storage Management\n5. File System",
+    "schedule": "Week Topics\n1 Course Overview\n2 Chap. 1, Introduction\n3 Chap. 2, Operating System Structures\nChap. 3, Processes\n4 Chap. 4, Thread and Concurrency\n5 Chap. 5, CPU Scheduling\n6 Chap. 6, Synchronization Tools\n7 Chap. 7, Synchronization Examples\n8 Chap. 8, Deadlocks\n9 Chap. 9, Main Memory\n10 Chap. 10, Virtual Memory\n11 (Midterm Exam)\n12 Chap. 11, Mass Storage Structure\n13 Chap. 12, I/O Systems\n14 Chap. 13-15, File System Interface/Implementation/Internals\n15 Chap. 18, Virtual Machines\n16 (Final Exam)",
+    "scorePolicy": "Written and programming exercises: ~40%\nMidterm exam: ~30%\nFinal exam: ~30%\n(optional) programming homeworks or projects: <= 10%",
+    "materials": "- Textbook: Operating System Concepts, 10th ed., by Avi Silberschatz, Peter Baer Galvin, and Greg Gagne, John Wiley & Sons, Inc. 2018. (東華/新月)\n. https://os-book.com/\n- References:\n. Papers from related conference proceedings or journals",
+    "consultation": "Class sessions will be recorded via iSchool+ and Teams whenever possible.\nThe TA and the teacher can be reached via e-mails, while sending messages in Teams is also possible.",
+    "remarks": "1. 課程相關訊息將透過以下管道公布: 北科i學園、Teams、或課程網頁: https://chriswjh.github.io/OSu/。\n2. 若因特殊情形無法到校，請使用Teams遠距即時上課 （帳號: 學號@cc.ntut.edu.tw）。\n3. 如果你開學後尚未被加入本課程之Teams團隊，請來信: jhwang@ntut.edu.tw，並註明課程名稱與你的班級、姓名。\n4. 課程相關訊息公告與問題諮詢，請詢問助教相關細節。",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

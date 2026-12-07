@@ -1,5 +1,21 @@
 [
   {
+    "teacher": "王正豪",
+    "email": "jhwang@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11297",
+    "latestUpdate": "2026-12-05 14:03:56",
+    "outline": "本課程旨在讓學生深入理解並掌握生成式人工智慧（Generative AI）的基本概念與實務應用。內容涵蓋GenAI介紹、提示工程（Prompt Engineering）、大規模語言模型（LLM）技術原理，以及設計思考專案，應用於金融或管理相關議題，並探討相關道德議題。課程強調實務應用，結合行銷理論和金融數據分析，邀請業界專家分享最新行業動態和實務經驗。\nThis course aims to provide students with a comprehensive understanding and mastery of the fundamental concepts and practical applications of Generative AI. The content covers an introduction to GenAI, Prompt Engineering, the technical principles of Large Language Models (LLM), and a design thinking project applied to finance or management-related issues, as well as discussions on relevant ethical topics. Emphasizing practical application, the course integrates marketing theories and financial data analysis, inviting industry experts to share the latest industry trends and practical insights.",
+    "schedule": "Week 1-6: (by Prof. Wang)\n自然語言處理介紹 深度學習簡介\n1. Words and Tokens\n2. Language Models\n3. Embeddings\n4. Neural Networks\n5. Deep learning and Transformers\n6. Midterm exam\n\nWeek 7-18: (by Prof. Cheng)\n生成式AI概述\nLLM理論\nprompt engineering RAG\n生成式AI任務工作坊(業師)\n生成式AI的資安或是 道德議題",
+    "scorePolicy": "期末報告(專案實作)\n課堂作業\n出席",
+    "materials": "Textbook:\n* Daniel Jurafsky and James H. Martin. 2026. Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models, 3rd edition. Online manuscript released August 19, 2026. https://web.stanford.edu/~jurafsky/slp3.",
+    "consultation": "The teacher can be reached via e-mails or messages in Microsoft Teams.\nFor any questions about the homeworks and exams, please contact with the TA.",
+    "remarks": "1. 課程相關訊息將透過以下管道公布: 北科i學園、Teams、或課程網頁: https://chriswjh.github.io/GenAI/。\n2. 若因特殊情形無法到校，請使用Teams遠距上課（帳號: 學號@cc.ntut.edu.tw）。\n3. 如果你開學後尚未被加入本課程之Teams團隊，請來信: jhwang@ntut.edu.tw，並註明課程名稱與你的班級、姓名。\n4. 其他課程相關作業或考試問題諮詢，請詢問課程助教相關細節。",
+    "resources": "● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  },
+  {
     "teacher": "鄭麗珍",
     "email": "jessicacheng@mail.ntut.edu.tw",
     "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12173",

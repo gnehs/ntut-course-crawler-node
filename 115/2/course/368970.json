@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "王正豪",
+    "email": "jhwang@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11297",
+    "latestUpdate": "2026-12-05 13:49:35",
+    "outline": "在各種應用情境中，非結構化的文件相當普遍。如何精確有效地從文件中擷取出重要資訊並分析語意，將有助於理解與彙整不同想法。本課程介紹基本的自然語言處理技術，包括: 語彙組成、語法分析、語意分析等，以及常見的文件探勘方法。除了傳統的詞性標註 (POS tagging)、關鍵詞擷取 (keyterm extraction)、中文斷詞 (word segmentation)等任務之外，也將探討不同的字詞與文件表達方式，並應用深度學習及大型語言模型進行有效的語意分析，如: 情緒分析、意見探勘等。",
+    "schedule": "1. Course Overview (1 wk)\n\nPart I: Natural Language Processing\nWeeks (2-9)\n\n2. Words and Tokens\n3. N-gram Language Models\n4. Logistic Regression and Text Classification\n5. Embeddings\n6. Neural Networks\n7. Large Language Models\n8. Transformers\n9. Information Retrieval and Retrieval-Augmented Generation\n\n10. Midterm\n\nPart II: Text Mining\nWeeks (11-15)\n\n11. Word embeddings\n12. Phrase mining\n13. Named entity recognition\n14. Pattern-based text mining\n15. Taxonomy mining\n\n16-18. Term Project Presentation",
+    "scorePolicy": "- Homework and Programming Exercises: ~40%\n- Mid-term exam: ~30%\n- Term Project: ~30%",
+    "materials": "Textbook:\n* Daniel Jurafsky and James H. Martin. 2026. Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition with Language Models, 3rd edition. Online manuscript released August 19, 2026. https://web.stanford.edu/~jurafsky/slp3.\n\nReferences:\n* Christopher Manning and Hinrich Schuetze,\nFoundations of Statistical Natural Language Processing, MIT Press, 1999.\n- https://nlp.stanford.edu/fsnlp/\n* James Allen, Natural Language Understanding, 2nd ed., Benjamin Cummings, 1994.\n* Stanford Course CS224N: Natural Language Processing with Deep Learning\n* UIUC Course CS447: Natural Language Processing\n* UIUC Course CS512: Data Mining: Principles and Algorithms\n* Related academic papers",
+    "consultation": "The teacher can be reached via e-mails or messages in Microsoft Teams.\nIf you have any questions about the homeworks and exams, please contact with the TA for more details.",
+    "remarks": "1. 課程相關訊息將透過以下管道公布: 北科i學園、Teams、或課程網頁: https://chriswjh.github.io/NLP_TM/。\n2. 若因特殊情形無法到校，請使用Teams遠距上課（帳號: 學號@cc.ntut.edu.tw）。\n3. 如果你開學後尚未被加入本課程之Teams團隊，請來信: jhwang@ntut.edu.tw，並註明課程名稱與你的班級、姓名。\n4. 有關課程相關作業或考試問題諮詢，請詢問助教相關細節。",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

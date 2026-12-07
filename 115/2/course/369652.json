@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "王秋玄",
+    "email": "chwang@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12721",
+    "latestUpdate": "2026-12-06 11:43:39",
+    "outline": "本課程以 TouchDesigner 為主要開發工具，透過即時影像、聲音與使用者輸入，學習互動程式設計的基本概念。學生將從節點、參數和資料流出發，逐步練習數值映射、條件判斷、事件觸發、狀態控制及模組化，並於課程後段使用基礎 Python 擴充互動行為。課程結合示範、實作練習與專題製作，期末完成一件可即時操作的互動作品。\nThis course introduces interactive programming through TouchDesigner. Students work with real-time images, sound, and user input while learning how data flows between nodes and controls parameters. Through hands-on exercises, they practice range mapping, conditional logic, event handling, state control, and modular design. Near the end of the course, students use short Python scripts to extend their interactive systems. The course culminates in a real-time interactive project that students demonstrate and explain.",
+    "schedule": "W1. Course Introduction\nW2. 2D Image Processing\nW3. Data and Signal Processing\nW4. Data Mapping\nW5. Condition and Event\nW6. Time and Transition\nW7. Sound-Driven Effect\nW8. Midterm Project Demonstration\nW9. 3D Object and Instancing\nW10. Component and Control Interface\nW11. Final Project Proposal\nW12. day off for school sports day\nW13. Advanced Topic - Python Integration I\nW14. Final Project Discussion\nW15. Advanced Topic - Python Integration II\nW16. Final Project Demonstration",
+    "scorePolicy": "Class Performance 25%\nMidterm Project 30%\nFinal Project 45%",
+    "materials": "https://learn.derivative.ca/",
+    "consultation": "Discord Channel\n王秋玄老師(chwang@ntut.edu.tw)",
+    "remarks": "",
+    "resources": "● 無 (None)",
+    "sdgs": "無（None）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]
