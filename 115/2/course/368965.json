@@ -2,6 +2,7 @@
   {
     "teacher": "江佩穎",
     "email": "peiyingc@mail.ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11634",
     "latestUpdate": "2026-12-02 15:55:32",
     "outline": "本課程以 iOS 應用程式開發為主軸，透過程式實作，引導學生從日常生活中的需求出發，設計並開發可在 iPhone 上執行的 App。\n\n課程從 iOS 應用程式架構、Xcode 開發環境與 Swift 語言基礎入門，介紹資料模型、閉包（Closure）與委派（Delegate）等概念。學生將先使用 UIKit 與 Storyboard 建構多畫面介面，練習事件處理、畫面導覽與資料傳遞，再以 SwiftUI 的宣告式語法設計介面，學習透過狀態與資料變化更新畫面。\n\n課程後段涵蓋使用者介面設計、多語系支援、本機資料儲存、裝置感測器、相機與多媒體，以及網路 API 資料存取。學生將透過期末專題整合所學，完成一個可操作的 iOS App，並展示操作流程與說明設計決策。",
     "schedule": "1. iOS 開發導論與 Xcode 環境建置\n認識 iOS 應用程式架構與開發流程，使用 Xcode 建立專案並在模擬器上執行。\n\n2. Swift 語言基礎\n學習變數、資料型別、控制流程、集合、函式與 Optional。\n\n3. Swift 資料模型與閉包\n使用結構與類別建立資料模型，並透過排序、篩選與事件處理練習閉包（Closure）。\n\n4. UIKit 與 Storyboard 介面開發\n使用 Storyboard 配置介面元件與 Auto Layout，透過 IBOutlet 和 IBAction 連接介面與程式。\n\n5. UIKit 多畫面應用\n認識視圖控制器的生命週期，實作畫面導覽與資料傳遞。\n\n6. SwiftUI 介面開發\n使用宣告式語法、版面配置容器與可重複使用的 View 建構介面。\n\n7. SwiftUI 狀態管理與畫面導覽\n使用 @State 與 @Binding 處理互動，實作清單、表單與多畫面導覽。\n\n8. 使用者介面設計與多語系支援\n練習介面配置、操作流程與文字在地化，檢查不同裝置尺寸與語言下的呈現。\n\n9. 應用程式資料管理\n規劃資料模型與畫面之間的資料流，實作本機資料儲存與讀取。\n\n10. 裝置感測器應用\n讀取裝置動態資料，並將感測結果應用於畫面顯示或互動操作。\n\n11. 相機與多媒體應用\n練習拍照、照片選取或音訊與影片播放，並處理相關權限。\n\n12. 網路資料存取\n呼叫 Web API、解析 JSON，並處理資料載入與錯誤狀態。\n\n13. 期末專題實作與成果展示\n從應用需求出發，整合介面、資料與 iOS 功能，展示操作流程並說明設計決策。",

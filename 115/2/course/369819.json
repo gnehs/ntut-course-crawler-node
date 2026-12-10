@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "李曉祺",
+    "email": "hcli@mail.ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=12352",
+    "latestUpdate": "2026-12-10 17:07:26",
+    "outline": "This course covers concepts of computation used in the analysis of engineering systems. It includes the following topics: data structures, algorithms for the solution and optimization of engineering system designs (greedy, dynamic programming, branch and bound, graph algorithms, nonlinear optimization), and introduction to complexity analysis. Object-oriented, efficient implementations of algorithms are emphasized.",
+    "schedule": "Week 1-2: Course Overview; Transition from C to C++ (Pointers, Structures, Arrays); Fundamental Mathematical Tools\nWeek 3-5: Algorithms: Analysis, complexity, and the lower bound of problems\nWeek 6-8: Array, Linked List, Stacks, and Queues\nWeek 9: Midterm\nWeek 10-11: Trees\nWeek 12-13: Graphs; group project team formation and topic selection\nWeek 14: Sorting\nWeek 15: Hashing; group project checkpoint\nWeek 16: Final\nWeek 17: Self-Directed Learning (1) - Group Project Submission\nWeek 18: Self-Directed Learning (2) - Peer Review and Self-Evaluation",
+    "scorePolicy": "Grading -\nHomework 15% (Programming in C/C++)\nLabs 10%\nMidterm 25%\nFinal 35%\nGroup Project 15% (Weeks 17-18)\n\nPolicy on Copying -\nCopying is not acceptable. Do your own work. For the group project, collaboration is expected within your team, but sharing code or reports between teams is considered copying. Submitted code may be checked for similarity.\n\nPolicy on Generative AI\n\nThe use of generative AI tools (e.g., ChatGPT, Claude, Copilot) is permitted, but it must be disclosed in your report, stating which tools you used and for what purpose. All submitted code must include comments written in your own words explaining what each function and key section does, including any code produced with AI assistance. You are responsible for understanding and being able to explain all submitted work. Undisclosed use of AI tools is treated as copying.",
+    "materials": "Textbook -\nHorowitz, Ellis, S. Sahni, and S. Rajasekaran, Computer Algorithms / C++.\n\nReference -\nHorowitz, Fundamentals of Data Structures in C 2/e, Silicon Press\nSummit, NJ: Silicon Press, 2007.\nM.T, Goodrich and R. Tamassia, Algorithm Design, John Wiley & Sons.\nT.H. Cormen, C.E. Leiserson, R.L. Rivest, and C. Stein, Introduction to Algorithms, 3rd Edition, The MIT Press, 2009.",
+    "consultation": "E-mail: hcli@mail.ntut.edu.tw",
+    "remarks": "",
+    "resources": "● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.",
+    "sdgs": "SDG17：夥伴關係（Partnerships for the Goals）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]
