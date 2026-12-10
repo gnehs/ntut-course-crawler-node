@@ -1,11 +1,11 @@
 {
   "name": "姚立德",
   "withdraw": 155,
-  "people": 3721,
+  "people": 3809,
   "rates": {
-    "all": "4.17",
-    "recent5Years": "6.23",
-    "recent3Years": "4.73"
+    "all": "4.07",
+    "recent5Years": "5.85",
+    "recent3Years": "4.35"
   },
   "course": [
     {
@@ -15,11 +15,24 @@
       },
       "id": "373447",
       "courseType": "★",
-      "people": "42",
+      "people": "65",
       "peopleWithdraw": "0",
       "year": "115",
       "sem": 2,
       "department": "main"
+    },
+    {
+      "name": {
+        "zh": "深度學習",
+        "en": "Deep Learning"
+      },
+      "id": "373447",
+      "courseType": "★",
+      "people": "65",
+      "peopleWithdraw": "0",
+      "year": "115",
+      "sem": 2,
+      "department": "研究所(日間部、進修部、週末碩士班)"
     },
     {
       "name": {
