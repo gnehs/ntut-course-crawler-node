@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "黃明熙",
+    "email": "simonh@ntut.edu.tw",
+    "latestUpdate": "2026-12-11 17:56:29",
+    "outline": "（一）三相三階併網轉換器基礎（60%）　介紹三相併網系統的電壓、電流與功率關係，說明三階轉換器的電路架構、開關狀態、脈波寬度調變（PWM）及直流側中點電壓平衡，並探討併網同步、電流控制與實功及虛功調節。\n（二）併網規範與控制策略（20%）　介紹低電壓穿越（LVRT）、高電壓穿越（HVRT）及頻率變化率（RoCoF）相關要求，並比較電網跟隨型（Grid-Following, GFL）與電網形成型（Grid-Forming, GFM）轉換器的控制原理及應用。\n（三）儲能技術（20%）　介紹傳統電池、超級電容器及飛輪儲能系統的工作原理，比較其能量密度、功率密度、響應時間及使用壽命，並說明其在電力系統中的應用。",
+    "schedule": "第 1–2 週　三相電壓、電流與功率分析，併網轉換器的基本架構。\n第 3–4 週　三階轉換器拓樸、開關狀態與輸出波形。\n第 5–6 週　脈波寬度調變、空間向量調變及直流側中點電壓平衡。\n第 7–8 週　併網濾波器、座標轉換及鎖相迴路（PLL）。\n第 9–10 週　併網電流控制、直流側電壓控制及實功與虛功調節。\n第 11–13 週　併網規範導讀、高低電壓穿越曲線判讀、RoCoF 要求，以及 GFL 與 GFM 控制比較。\n第 14–16 週　依序介紹傳統電池、超級電容器及飛輪儲能系統，並比較各類儲能技術的應用。",
+    "scorePolicy": "作業及平常學習40%, 期中考26%, 期末考26%, 彈性學習8%",
+    "materials": "Ebook, paper",
+    "consultation": "以line建立學習群組",
+    "remarks": "",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "SDG1：消除貧窮（No Poverty）\nSDG3：良好健康和福祉（Good Health and Well-being）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]
