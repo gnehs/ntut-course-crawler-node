@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "劉宇晨",
+    "email": "ycliu@ntut.edu.tw",
+    "latestUpdate": "2026-12-15 16:46:25",
+    "outline": "本課程旨在培養研究生在高頻電源轉換器中磁性元件設計的理論基礎與實務能力，內容涵蓋高頻變壓器與電感器之電磁原理、設計方法與工程實務。課程將從磁性材料特性、磁路模型與損耗機制出發，系統性介紹高頻電源磁性元件的設計流程，包括磁芯選型、匝數計算、漏感與寄生參數控制、導體損耗分析以及熱管理等關鍵議題。\n在理論分析之外，本課程亦強調工程實務與設計工具的應用。學生將學習如何使用電磁模擬工具（如 ANSYS Maxwell）建立磁性元件模型，分析磁場分佈、漏磁場、磁芯損耗與導體交流損耗，並將模擬結果與理論模型相互驗證。此外，課程亦將探討高頻電源轉換器（如 LLC、Buck轉換器）中磁性元件的設計需求與優化方法，包括平板變壓器（Planar Transformer）、耦合電感（Coupled Inductor）及高功率密度磁件設計。\n透過理論講授、模擬分析與設計實作，本課程將培養學生具備高頻電源磁性元件之完整設計能力，使其能從系統需求出發，完成磁性元件的建模、設計、模擬與驗證，並具備應用於高效率電源轉換器與高功率密度電力電子系統之能力。\nThis course aims to equip graduate students with both theoretical foundations and practical design skills for magnetic components used in high-frequency power converters. The course covers the electromagnetic principles, modeling techniques, and engineering practices involved in the design of high-frequency transformers and inductors.\nStarting from magnetic material properties, magnetic circuit modeling, and loss mechanisms, the course introduces a systematic design methodology for high-frequency power magnetics. Key topics include core selection, turns calculation, leakage inductance control, parasitic parameter modeling, conductor loss analysis, and thermal considerations in magnetic component design.\nIn addition to theoretical analysis, the course emphasizes practical design methodologies and simulation tools. Students will learn to use electromagnetic simulation software (e.g., ANSYS Maxwell) to construct magnetic component models and analyze magnetic field distribution, leakage",
+    "schedule": "週 單元主題 模擬或實作重點\n1 課程介紹、電磁基礎回顧（B、H、μ、安培定律、法拉第定律） 認識 Maxwell 介面\n2 磁路模型與電感基礎（磁阻、氣隙、AL 值、L = N²/R） 手算與 Maxwell 靜磁場比較電感值\n3 磁性材料（鐵氧體、粉芯、奈米晶、矽鋼）：B-H 曲線、飽和、μ 隨頻率與溫度變化 在 Maxwell 設定非線性材料\n4 磁芯損耗（Steinmetz、iGSE、DC bias 影響） 用廠商或網站工具估算損耗\n5 電感器設計流程（選芯、匝數、氣隙、飽和與溫升） 完成 Buck 電感的手算設計\n6 氣隙邊緣磁場（fringing）與漏磁 Maxwell 觀察氣隙附近磁場分佈\n7 電感設計驗證：Buck 電感的完整流程 理論值與模擬值比對\n8 期中驗收：Buck 電感設計與模擬報告 口頭報告加繳交檔案\n9 變壓器基礎（理想變壓器、磁化電感、漏感、等效電路） 參數萃取：Lm、Lk\n10 繞組交流損耗（集膚效應、鄰近效應、Dowell、Litz 線與箔） Rac 與 Rdc 手算\n11 渦流場分析與繞組損耗模擬 Maxwell 渦流場求 Rac，並與理論比較\n12 漏感與寄生參數（繞組交錯、層間電容、LLC 對 Lk 的需求） 比較不同繞組排列的漏感\n13 平板變壓器（PCB 繞組、結構、損耗與漏感） 建立 LLC 平板變壓器模型\n14 耦合電感與整合磁件（多相 Buck 應用，概念為主） 耦合係數與漣波電流模擬\n15 熱管理與高功率密度取捨（熱阻、損耗到溫升） 由損耗估算溫升，並討論體積與損耗的取捨\n16 期末成果發表（設計、模擬、驗證） 每組 10–15 分鐘報告",
+    "scorePolicy": "課堂練習與參與 15%、每週模擬作業 15%、期中 30%、期末專題 30%、彈性學習 10%。",
+    "materials": "自編講義",
+    "consultation": "老師與助教",
+    "remarks": "",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "sdgs": "SDG4：優質教育（Quality Education）\nSDG7：可負擔的潔淨能源（Affordable and Clean Energy）\nSDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]

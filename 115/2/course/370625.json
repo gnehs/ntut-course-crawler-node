@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "紀乃文",
+    "email": "nwchi@ntut.edu.tw",
+    "latestUpdate": "2026-12-15 09:58:47",
+    "outline": "物件導向程式設計以類別與物件為核心概念，輔以靜態的屬性及動態的方法，能夠直覺並且系統化地描述真實世界的事物，再輔以封裝、繼承、多型、介面等機制，能夠有效率地達到程式碼的共享及再利用，因此物件導向程式設計的功能不但被各式各樣的程式語言所廣泛支援，亦已形成了一門獨立的學問。\n\n而資料庫是重要、普遍且實用的資訊管理核心技術。但在另一方面，資料庫的開發與實作過程對於理解物件導向程式設計更是一個良好的契機與範例。本課程將以土木營建領域的範例出發，教導修課同學開發輔助工程資訊管理之資料庫系統，並在資料的分析處理及使用者介面的實作上導入物件導向程式設計的概念。\nObject-Oriented Programming (OOP) is a programming paradigm based on the concept of class and objects. With properties and methods that can describe the features of classes, a programmer can model the real world objects in an systematical way. In addition, the three important mechanisms of OOP, which are encapsulation, inheritance, and polymorphism, also enable a programmer to reuse and share their code easily and efficiently.\n\nBase on the Architecture/Engineering/Construction applications, this course aims to train the enrolled student for developing the basic OOP concepts, analyzing the database schemas, as well as implementing the OOP skills on information systems developments.",
+    "schedule": "1 course introduction\n2-3 review of basic C# programming skills\n5-6 oop concept: class and objects, attribute and methods\n7-8 oop application: collection objects\n9 final project proposal presentation\n10-11 oop concept: inheritance, polymorphism, and interface\n12-13 database design and normalization: 1NF, 2NF, 3NF, and BCNF\n14 database implementation: MS SQL Server and MS Access\n15 database application: windows form and ASP.NET\n16 final project presentation",
+    "scorePolicy": "lab exercise(60%) and final project(40%)",
+    "materials": "Joseph Albahari and Ben Albahari (2012),”C# 5.0 in a Nutshell”, 5th Edition, O'Reilly Media",
+    "consultation": "nwchi@ntut.edu.tw",
+    "remarks": "",
+    "resources": "● 數位科技融入 (Digital Technology Integration)\n運用生成式AI、VR/AR、IoT、IRS等新興科技輔助教學與評量。\nUtilizes emerging technologies such as Generative AI, VR/AR, IoT, and IRS (Interactive Response Systems) to facilitate teaching and assessment.\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "無（None）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]

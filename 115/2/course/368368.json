@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "teacher": "劉宇晨",
+    "email": "ycliu@ntut.edu.tw",
+    "latestUpdate": "2026-12-15 16:35:32",
+    "outline": "一條主線：16 週圍繞同一台降壓轉換器，從設計、模擬、組裝、量測、損耗分析，一路做到閉迴路控制，每週的結果都是下一週的基礎。\n大四定位：前 8 週帶著做，後 8 週逐步放手，學生要自己提出假設、設計量測、解釋差異。\n每週固定結構：預習（模擬或計算）→ 實作量測 → 與預習值比對 → 簡短報告。",
+    "schedule": "週 單元主題\n1 課程介紹、實驗室安全、儀器使用（示波器、電源供應器、電子負載）\n2 降壓轉換器原理與設計計算（Vin、Vout、fsw、L、C）\n3 電路模擬（SIMPLIS 或 PLECS）與波形預測\n4 元件資料表判讀（MOSFET、電感、電容、驅動器）\n5 PCB 佈局與量測注意事項（迴路面積、探棒接地）\n6 組裝、焊接與通電前檢查\n7 首次上電：開迴路、閘極驅動與開關節點波形、死區\n8 期中驗收：CCM 穩態量測，與模擬和設計值比對\n9 輕載與 DCM／BCM 操作\n10 效率量測：10%–100% 負載的效率曲線\n11 損耗分解：導通、切換、電感、電容損耗估算與比對\n12 電感與鐵心損耗：DCR、鐵心損耗、溫升\n13 閉迴路控制：補償器設計與頻率響應量測\n14 負載暫態與穩定度驗證\n15 效率改善實作（例如調整死區、頻率或元件）\n16 期末成果驗收與口頭報告",
+    "scorePolicy": "每週實驗報告 25%、預習與操作 15%、期中驗收 25%、期末驗收與報告 25%、彈性學習 10%。",
+    "materials": "自編教材",
+    "consultation": "老師與助教",
+    "remarks": "",
+    "resources": "● 參與式創新教學 (Participatory & Innovative Teaching)\n強調學生參與與產出，導入翻轉、PBL/專題、設計思考或遊戲化等策略。\nEmphasizes student engagement and outcomes by adopting strategies such as Flipped Classroom, PBL (Problem/Project- Based Learning), Design Thinking, or Gamification.",
+    "sdgs": "SDG3：良好健康和福祉（Good Health and Well-being）\nSDG5：性別平等（Gender Equality）\nSDG7：可負擔的潔淨能源（Affordable and Clean Energy）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": false
+  }
+]
