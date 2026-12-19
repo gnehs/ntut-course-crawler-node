@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "teacher": "許哲奇",
+    "email": "cshu@ntut.edu.tw",
+    "officeHoursLink": "https://aps.ntut.edu.tw/course/mobile/Teach.jsp?format=-6&year=115&sem=2&code=11726",
+    "latestUpdate": "2026-12-17 16:29:18",
+    "outline": "The purpose of this course is to apply the key concepts of automatic control and instrumentation to process plants. Material and energy balances are used to model unsteady state (dynamic) process systems where control algorithms are required to bring the process back to equilibrium. Laplace Transforms are used as a means to conveniently solve ordinary differential equations, which are used when describing process control systems. Control loops are developed to represent industrial processes enabling appropriate control approaches to be elucidated. Commonly used sensing, transmission and final control elements are described . At the end of the course, the students will have an appreciation of the fundamental importance of control systems for the safe and sustainable operation of process plants.",
+    "schedule": "1-2 weeks: Introduction to Process Control\n3-4 weeks: Review of ODEs and Laplace transforms\n5-6 weeks: Process Modeling\n7-8 weeks: Transfer Functions\n9 week: Mid-Term Exam Week\n11-12 week: Basic concept of control\n13-14 week: Stability Analysis\n15 week: PID Controller\n16 week: Final Exam\n17 week: Control Strategies\n18 week: Discussion Class",
+    "scorePolicy": "Homework and Quizzes 10%\nAttendance 24%\nOnline digital learning 6%\nFinal Exam 60%",
+    "materials": "\" Process Dynamics and Control \" 4th edition\nAuthor: Seborg,Edgar, Mellichamp and Doyle",
+    "consultation": "To ask questions in class is strongly recommended. You can also email me to schedule a meeting during office hours.",
+    "remarks": "Please always pay attention to the announcement in Taipei tech i school.",
+    "resources": "● 混成學習 (Blended Learning)\n課程結合實體授課與線上學習（同步視訊／非同步活動）。\nCombines face-to-face instruction with online learning (including synchronous video sessions or asynchronous activities).\n● 數位教材資源應用 (Application of Digital Resources)\n採用影音多媒體或具開放授權之資源（如OCW、開放教科書）作為主要或輔助教材。\nAdopts multimedia or open-licensed resources (e.g., OCW, Open Textbooks) as primary or supplementary teaching materials.",
+    "sdgs": "SDG9：產業創新與基礎設施（Industry, Innovation and Infrastructure）",
+    "aiUsage": "",
+    "foreignLanguageTextbooks": true
+  }
+]
